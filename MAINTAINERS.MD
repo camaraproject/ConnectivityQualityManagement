@@ -8,6 +8,7 @@ Snapshot as of 2026-12-18:
 | CableLabs           | Randy Levensalor           | RandyLevensalor       |
 | Deutsche Telekom AG | Herbert Damker             | hdamker               |
 | Ericsson            | Emil Zhang                 | emilcheung            |
+| Ericsson            | Hubert Przybysz            | hubertp-ericsson      |
 | Ericsson            | Thorsten Lohmar            | tlohmar               |
 | KDDI                | Masaharu Hattori           | Masa8106              |
 | KDDI                | Toshi (Toshiyasu) Wakayama | ToshiWakayama-KDDI    |
@@ -15,6 +16,7 @@ Snapshot as of 2026-12-18:
 | Orange              | Patrice Conil              | patrice-conil         |
 | Orange              | Sylvain Morel              | SylMOREL              |
 | Spry Fox Networks   | Ramesh Shanmugasundaram    | sfnuser               |
+| T-Mobile US         | G. Murat Karabulut         | gmuratk               |
 | Telefonica          | Alberto Ramos              | albertoramosmonagas   |
 | Verizon/5GFF        | Mahesh Chapalamadugu       | maheshc01             |
 | Verizon/5GFF        | Syed Rehman                | SyeddR                |
